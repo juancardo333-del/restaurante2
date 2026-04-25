@@ -1,0 +1,197 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* HEADER */
+.header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: rgba(243, 46, 46, 0.8);
+    z-index: 1000;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(5, 5, 5);
+}
+
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav a{
+    color: rgb(0, 0, 0);
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #ff6347;
+}
+
+/* HERO */
+.hero{
+    height: 70vh; /* Ajustado para que no sea excesivamente alto */
+    background: url(img/image1.svg) no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.hero-content{
+    position: relative;
+    color: white;
+    text-align: center;
+}
+
+.hero-content h1{
+    font-size: 60px;
+}
+
+.hero-content p{
+    margin: 20px 0;
+    font-size: 20px;
+}
+
+/* ESTILO DEL BOTÓN HISTORIA */
+.btn-historia{
+    padding: 20px 45px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    background-color: #130b0a;
+    border-radius: 16px; /* Corregido de tu código original */
+    margin-top: 20px;
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.btn-historia:hover{
+    background-color: #eeeae8;
+    color: #130b0a;
+}
+
+/* MENÚ */
+.menu{
+    margin-top: 80px;
+    text-align: center;
+}
+
+.menu h2{
+    margin-top: 80px;
+    margin-bottom: 30px;
+}
+
+.cards{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 300px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body{
+    padding: 15px;
+}
+
+.card-body span{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #ff4500;
+}
+
+/* GALERIA */
+.grid-galeria{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.grid-galeria img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* AJUSTE IMAGEN HISTORIA */
+.historia-content {
+    margin-top: 120px; 
+    text-align: center;
+}
+
+.img-historia-final {
+    max-width: 100%;
+    height: auto;
+    max-height: 500px; 
+    border-radius: 15px;
+    margin-top: 30px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* FOOTER */
+.footer{
+    margin-top: 60px;
+    background-color: #111;
+    color: white;
+    padding-bottom: 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom{
+    text-align: center;
+    padding: 15px;
+    background-color: #111;
+    font-size: 14px;
+}
